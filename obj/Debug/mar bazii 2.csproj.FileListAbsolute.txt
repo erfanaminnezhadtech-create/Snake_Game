@@ -1,0 +1,6 @@
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\bin\Debug\mar bazii 2.exe.config
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\obj\Debug\mar bazii 2.csprojResolveAssemblyReference.cache
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\bin\Debug\mar bazii 2.exe
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\bin\Debug\mar bazii 2.pdb
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\obj\Debug\mar bazii 2.exe
+C:\Users\SamGostar\OneDrive\Desktop\mar bazii 2\mar bazii 2\obj\Debug\mar bazii 2.pdb
